@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <div> 
+        <ul>
+    <% for (let i = 0; i < messages.length; i++) { %>
+
+        <form method = "GET" action = "/message/<%= i %>">
+      <li>
+            
+          <span> <%= messages[i].text %> </span>
+          <span> <%= messages[i].user %> </span>
+          <span> <%= messages[i].added %> </span>
+          <button>Open Me</button>
+        
+      </li>
+      </form>
+    <% } %>
+        </h1>
+
+       
+        <% links.forEach((link) => { %>
+
+            <a href="<%= link.href %>">
+           <span> <%= link.text %> </span>
+
+       <%});%>
+  
+       
+      
+    </div>
+</head>
+<body>
+    
+</body>
+</html>
